@@ -1,2 +1,2 @@
 # ESCOLAMARDITA
-site de caluladora (confia)
+feito por Juan
